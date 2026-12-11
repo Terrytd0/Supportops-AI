@@ -19,7 +19,7 @@ Case-Study+Technical-Architecture/
 
 ## What each document is for
 
-- **Case Study** — the story: the problem (safe automation of support triage), the solution (LangGraph control flow + CrewAI reasoning + a deterministic policy engine), and the evidence it works. A **Resources** section at the bottom links to the GitHub repo, README, demo video, and docs folder for anyone who wants to verify or dig deeper.
+- **Case Study** — the story: the problem (safe automation of support triage), the solution (LangGraph control flow + CrewAI reasoning + a deterministic policy engine), and the evidence it works. A **Resources** section at the bottom links to the GitHub repo, README, and docs folder for anyone who wants to verify or dig deeper.
 - **Technical Architecture** — the engineering reference: system architecture, per-capability build status (implemented / partial / not built), data flow, error handling, testing approach, and an explicit list of open architectural gaps — including a fixed-value confidence-score placeholder the codebase itself names honestly rather than hiding.
 
 ## Why this project reads differently from a finished-product case study

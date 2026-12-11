@@ -185,7 +185,6 @@ Want to verify or explore this further? Here you go.
 |---|---|
 | **GitHub repository** — full source, commit history, 167 passing tests | [github.com/Terrytd0/Supportops-AI](https://github.com/Terrytd0/Supportops-AI) |
 | **README** — setup, feature list, architecture overview | [README.md](https://github.com/Terrytd0/Supportops-AI/blob/main/README.md) |
-| **Demo video** — live walkthrough of the workflow end to end | [Watch on Google Drive](https://drive.google.com/file/d/1l83yIoBXb22EAfT8fKwjv2sd-idlKNDQ/view?usp=drive_link) |
 | **Case Study** — the companion document to this architecture reference | [case-study.md](case-study.md) |
 | **Full docs folder** — architecture, requirements, ADRs, design review | [docs/](https://github.com/Terrytd0/Supportops-AI/tree/main/docs) |
 
